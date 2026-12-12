@@ -6,7 +6,12 @@ edition.workspace = true
 license.workspace = true
 rust-version = "1.95"
 publish = false
-default-run = "cadcraft"
+default-run = "zankacad"
+
+# The crate keeps its upstream name for simple merges; the program is zankacad.exe.
+[[bin]]
+name = "zankacad"
+path = "src/main.rs"
 
 [lints]
 workspace = true

@@ -50,12 +50,12 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "CADCraft Nightly" } else { "CADCraft" })
-        .set("FileDescription", if nightly { "CADCraft Nightly computer-aided design" } else { "CADCraft computer-aided design" })
+        .set("ProductName", if nightly { "ZankaCAD Nightly" } else { "ZankaCAD" })
+        .set("FileDescription", if nightly { "ZankaCAD Nightly computer-aided design" } else { "ZankaCAD computer-aided design" })
         .set("CompanyName", "Learning Machines LLC")
-        .set("LegalCopyright", "Copyright (c) 2026 ArtCraft Team and the CADCraft contributors. MIT OR Apache-2.0.")
-        .set("OriginalFilename", "cadcraft.exe")
-        .set("InternalName", "cadcraft");
+        .set("LegalCopyright", "Copyright (c) 2026 ArtCraft Team and the ZankaCAD contributors. MIT OR Apache-2.0.")
+        .set("OriginalFilename", "zankacad.exe")
+        .set("InternalName", "zankacad");
     if nightly {
         // The Launcher verifies the PE ProductVersion against the exact feed identity, not FileVersion.
         res.set("ProductVersion", &built_version);

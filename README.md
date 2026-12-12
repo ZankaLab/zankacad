@@ -1,3 +1,13 @@
+# ZankaCAD
+
+**ZankaCAD** is part of **ZankaStudios** (AutoCAD-style). It is a fork of [CADCraft](https://github.com/storytold/cadcraft) by the ArtCraft Team (MIT OR Apache-2.0) with its own name, icon and branding; ZankaStudios is not affiliated with ArtCraft. See [NOTICE](NOTICE).
+
+Build: `cargo build --release -p cadcraft` (the program is `zankacad.exe`). Upstream updates: `git fetch upstream && git merge upstream/main`.
+
+The upstream README follows.
+
+---
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
